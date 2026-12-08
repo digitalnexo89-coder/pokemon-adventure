@@ -1,0 +1,1 @@
+*{box-sizing:border-box;margin:0;padding:0}body{background-color:#222;justify-content:center;align-items:center;min-height:100vh;display:flex}#game{border:3px solid #fff;max-width:100vw}#game canvas{max-width:100%;display:block;height:auto!important}
